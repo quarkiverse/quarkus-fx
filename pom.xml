@@ -17,7 +17,7 @@
         <module>runtime</module>
     </modules>
     <properties>
-        <quarkus.version>4.0.1</quarkus.version>
+        <quarkus.version>4.0.2.1</quarkus.version>
         <javafx.version>22.0.2</javafx.version>
         <maven.compiler.release>21</maven.compiler.release>
     </properties>
@@ -42,7 +42,7 @@
                 </plugin>
                 <plugin>
                     <artifactId>maven-surefire-plugin</artifactId>
-                    <version>3.6.1</version>
+                    <version>3.7.0</version>
                     <configuration>
                         <systemPropertyVariables>
                             <java.util.logging.manager>org.jboss.logmanager.LogManager</java.util.logging.manager>
